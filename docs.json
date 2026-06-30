@@ -1,11 +1,11 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "name": "PULSEIntel Pro Help Center",
+  "name": "Voru Help Center",
   "colors": {
-    "primary": "#7C3AED",
-    "light": "#A78BFA",
-    "dark": "#5B21B6"
+    "primary": "#1e3a8a",
+    "light": "#60a5fa",
+    "dark": "#1e3a8a"
   },
   "favicon": "/images/pulseappiconemblem.png",
   "navigation": {
@@ -16,39 +16,79 @@
           {
             "group": "Getting Started",
             "pages": [
-              "index",
+              "introduction",
               "quickstart",
-              "best-practices"
+              "user-roles"
             ]
           },
           {
-            "group": "Your Account",
+            "group": "Dashboard",
             "pages": [
-              "account/profile",
-              "account/settings",
-              "account/billing",
-              "account/security"
+              "dashboard/overview"
             ]
           },
           {
-            "group": "Features",
+            "group": "Daily Lead Generation",
             "pages": [
-              "features/dashboard",
-              "features/ai-agents",
-              "features/goals",
-              "features/crm",
-              "features/content-studio",
-              "features/marketing-hub",
-              "features/intelligence",
-              "features/roleplay"
+              "lead-gen/tracker",
+              "lead-gen/nurture-crm"
             ]
           },
           {
-            "group": "Troubleshooting",
+            "group": "Pipeline and Transactions",
             "pages": [
-              "troubleshooting/common-issues",
-              "troubleshooting/login-problems",
-              "troubleshooting/connectivity-issues"
+              "pipeline/overview",
+              "pipeline/transaction-statuses",
+              "pipeline/adding-transactions",
+              "pipeline/importing"
+            ]
+          },
+          {
+            "group": "Goals and Performance",
+            "pages": [
+              "goals/setting-goals",
+              "goals/scorecards",
+              "goals/leaderboard",
+              "goals/sold-board"
+            ]
+          },
+          {
+            "group": "Financial Management",
+            "pages": [
+              "financials/business-plan",
+              "financials/financials",
+              "financials/roi-tracker"
+            ]
+          },
+          {
+            "group": "Analytics and Reports",
+            "pages": [
+              "analytics/trends",
+              "analytics/reports"
+            ]
+          },
+          {
+            "group": "Team Features",
+            "pages": [
+              "team/contests",
+              "team/whiteboard",
+              "team/team-management"
+            ]
+          },
+          {
+            "group": "Settings and Configuration",
+            "pages": [
+              "settings/profile",
+              "settings/team-settings",
+              "settings/custom-metrics",
+              "settings/integrations"
+            ]
+          },
+          {
+            "group": "Help and FAQ",
+            "pages": [
+              "help/faq",
+              "help/best-practices"
             ]
           }
         ]
@@ -64,18 +104,14 @@
     "href": "https://docs.pulseintelpro.com"
   },
   "navbar": {
-    "links": [
-      {
-        "label": "Email Support",
-        "href": "mailto:team@powerunitcoaching.com"
-      },
-      {
-        "label": "Login",
-        "href": "https://app.pulseintelpro.com"
-      }
-    ]
+    "primary": {
+      "type": "button",
+      "label": "Go to Voru",
+      "href": "https://voru.app"
+    }
   },
   "footer": {
     "socials": {}
-  }
+  },
+  "description": "Everything you need to know about Voru, the real estate leadership and team performance platform."
 }
